@@ -1,3 +1,6 @@
+
+# Breaking the Echo Chamber: Vision-Language Rectification for Weakly Supervised Temporal Action Localization, IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)
+
 ## Preparation
 CUDA Version: 11.7
 
